@@ -1,0 +1,52 @@
+# ─── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ─── Virtual Environment ──────────────────────────────────────
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# ─── Environment Variables ───────────────────────────────────
+.env
+*.env
+
+# ─── Django ──────────────────────────────────────────────────
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# ─── Celery ──────────────────────────────────────────────────
+celerybeat-schedule
+celerybeat.pid
+
+# ─── IDEs ────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ─── Node (Frontend) ─────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.env
